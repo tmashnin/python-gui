@@ -1,0 +1,2 @@
+# Версия customtkinter, проверенная в главе 5
+customtkinter==6.0.0

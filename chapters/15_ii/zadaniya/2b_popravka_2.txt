@@ -1,0 +1,6 @@
+Главная ошибка осталась. Окно не открывается:
+AttributeError: 'Ledger' object has no attribute 'items_changed'
+
+Удали строку self.ledger.items_changed.connect(self._refresh): после добавления и удаления метод _refresh и так вызывается. Больше ничего не меняй.
+
+Выведи файл app.py целиком в одном блоке кода.

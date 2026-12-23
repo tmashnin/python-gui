@@ -1,0 +1,2 @@
+# Tkinter входит в Python. Пакет ttkbootstrap нужен только для раздела 4.7.
+ttkbootstrap==2.2.8

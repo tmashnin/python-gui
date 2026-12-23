@@ -1,0 +1,16 @@
+Напиши один файл app.py на Python 3.13 и PySide6 6.8 или новее: окно программы «Трекер расходов».
+
+Логика уже написана в файле logic.py, её менять нельзя:
+- parse_amount(text: str) -> Decimal, при ошибке ValueError с текстом на русском;
+- dataclass Expense с полями day (date), amount (Decimal), category, note;
+- class Ledger: список items, методы add(day, amount, category, note=""), remove(index), total() -> Decimal, save(path), метод класса open(path) -> Ledger.
+
+Требования к окну:
+- class MainWindow(QMainWindow), конструктор MainWindow(path).
+- Поля: дата, сумма, категория, заметка. Кнопки «Добавить» и «Удалить». Таблица записей и строка с общей суммой.
+- Имена виджетов: amount_edit, category_box, note_edit, date_edit, add_button, delete_button, table, total_label, error_label.
+- Ошибка ввода показывается в error_label и не закрывает программу. После удачного добавления error_label пустой.
+- Данные сохраняются после каждого изменения.
+- Таблицу нельзя редактировать двойным щелчком.
+
+Выведи только код файла в одном блоке, без рассуждений в комментариях.
